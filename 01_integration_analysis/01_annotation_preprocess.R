@@ -5,13 +5,13 @@ Created on Thr Aug 15 2024
 
 "
 
-source("Code/Utils.R")
+source("Code/utils.R")
 
 # Extract gene symbols from the GEO gene expression datasets.
 # https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96058
 # https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81538
 # https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135298
-GSE96058 <- fread("GPL11154-GPL18573_gene.csv")$Gene
+GSE96058 <- fread("GSE96058_gene.csv")$Gene
 GSE81538 <- fread("GSE81538_gene.csv")$Gene
 GSE135298 <- fread("Rawdata/GSE135298_gene.csv")$Gene
 

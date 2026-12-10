@@ -5,7 +5,7 @@ Created on Thr Aug 15 2024
 
 "
 
-source("Utils.R")
+source("utils.R")
 
 # Load the TCGA-BRCA gene expression data and convert log2(FPKM + 1) values to log2(TPM + 1) values.
 # https://gdcv18.xenahubs.net/download/TCGA-BRCA.htseq_fpkm.tsv.gz

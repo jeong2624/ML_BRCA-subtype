@@ -4,7 +4,7 @@ Created on Thr Aug 15 2024
 @author: Jeong-Woon, Park
 "
 
-source("Utils.R")
+source("utils.R")
 
 # Define Gene variable, which derived from correlation analysis between gene expression and peak signal in 68 matched TCGA-BRCA patients
 Gene <- fread("common_gene.csv", data.table = FALSE)$Gene
