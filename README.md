@@ -22,12 +22,12 @@ Breast cancer is categorized into four main intrinsic subtypes, and distinguishi
 
 | Folder | Language | Content |
 |---|---|---|
-| `Integration_analysis` | R | Data integration, preprocessing, and integrative analysis of RNA-seq and ATAC-seq |
-| `Feature_selection` | Python | Feature selection |
-| `Model_Selection` | Python | Model training and selection |
-| `External_validation` | Python | External validation |
-| `Gene_enrichment_analysis` | R | Gene enrichment analysis |
-| `Motif_discovery` | R | Motif discovery |
+| `01_integration_analysis` | R | Data integration, preprocessing, and integrative analysis of RNA-seq and ATAC-seq |
+| `02_feature_selection` | Python | Feature selection |
+| `03_model_selection` | Python | Model training and selection |
+| `04_external_validation` | Python | External validation |
+| `05_gene_enrichment_analysis` | R | Gene enrichment analysis |
+| `06_motif_discovery` | R | Motif discovery |
 | `environment.yaml` | – | Environment file |
 
 > [!NOTE]
