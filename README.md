@@ -14,9 +14,11 @@
 
 </div>
 
-## Abstract
+## Background
 
-Breast cancer is categorized into four main intrinsic subtypes, and distinguishing between these subtypes is crucial for providing personalized treatment to patients. However, systematic analyses exploring the connections between gene expression and chromatin accessibility using bulk RNA-seq and ATAC-seq data, coupled with machine learning algorithms, are lacking. In this study, we developed a classification model based on the integrative analysis of RNA-seq transcriptome and ATAC-seq epigenetic information. We identified 10 signature genes associated with these intrinsic subtypes, which were predominantly linked to immune responses, hormone signaling, cancer progression, and cellular proliferation.
+- Breast cancer is categorized into four main intrinsic subtypes (Luminal A, Luminal B, Her2-enriched, and Basal-like), and distinguishing between them is crucial for providing personalized treatment to patients.
+- Systematic analyses exploring the connections between gene expression and chromatin accessibility, using bulk RNA-seq and ATAC-seq data together with machine learning algorithms, are lacking.
+- **Goal**: develop a classification model for the intrinsic subtypes based on the integrative analysis of RNA-seq and ATAC-seq, identify the signature genes associated with the subtypes, and explore potential transcription factor binding sites (motif discovery).
 
 ## Repository Structure
 
@@ -74,4 +76,24 @@ umap-learn==0.5.6
 
 ## Citation
 
-Jeong-Woon Park and Je-Keun Rhee (2024). Integrative analysis of ATAC-seq and RNA-seq through machine learning identifies 10 signature genes for breast cancer intrinsic subtypes. *Biology*, 13(10), 799. [https://doi.org/10.3390/biology13100799](https://doi.org/10.3390/biology13100799)
+If you use this code, please cite:
+
+Jeong-Woon Park, Je-Keun Rhee (2024). *Integrative Analysis of ATAC-Seq and RNA-Seq through Machine Learning Identifies 10 Signature Genes for Breast Cancer Intrinsic Subtypes.* Biology, 13(10), 799. [https://doi.org/10.3390/biology13100799](https://doi.org/10.3390/biology13100799)
+
+<details>
+<summary><b>BibTeX</b></summary>
+
+```bibtex
+@article{park2024integrative,
+  title   = {Integrative Analysis of ATAC-Seq and RNA-Seq through Machine Learning Identifies 10 Signature Genes for Breast Cancer Intrinsic Subtypes},
+  author  = {Park, Jeong-Woon and Rhee, Je-Keun},
+  journal = {Biology},
+  year    = {2024},
+  volume  = {13},
+  number  = {10},
+  pages   = {799},
+  doi     = {10.3390/biology13100799}
+}
+```
+
+</details>
