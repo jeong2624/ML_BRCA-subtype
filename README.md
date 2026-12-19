@@ -1,5 +1,7 @@
 # Integrative analysis of ATAC-seq and RNA-seq through machine learning identifies 10 signature genes for breast cancer intrinsic subtypes
 
+> *Conducted as an M.S. student in the **Biomedical Data Science Lab**, **Department of Bioinformatics & Life Science**, Soongsil University.*
+
 [![Biology](https://img.shields.io/badge/MDPI-Biology%202024-6C63FF?style=flat-square)](https://doi.org/10.3390/biology13100799)
 [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fbiology13100799-3EC6E0?style=flat-square)](https://doi.org/10.3390/biology13100799)
 ![R](https://img.shields.io/badge/R-4.4.1-276DC3?style=flat-square&logo=r&logoColor=white)
